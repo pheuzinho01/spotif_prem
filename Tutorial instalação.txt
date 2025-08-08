@@ -1,0 +1,26 @@
+🎧 Tutorial de Instalação - Spotify Premium
+
+Siga o passo a passo abaixo para garantir uma instalação correta:
+
+1. Extraia o arquivo .zip
+Clique com o botão direito no arquivo baixado e selecione "Extrair aqui" ou "Extrair para \[nome da pasta]".
+
+2. Caso já tenha o Spotify, feche-o completamente
+Certifique-se de que o Spotify está fechado, inclusive na barra de tarefas (ao lado do relógio).
+Se estiver lá, clique com o botão direito no ícone e selecione "Sair" ou "Fechar".
+
+3. Se não tiver o Spotify, o ativador irá instalar de forma automática, então fique tranquilo! 
+
+4. Execute o instalador
+Na pasta extraída, dê 2 cliques no arquivo "Ativador".
+
+5. Aguarde a instalação ser concluída
+O processo será feito automaticamente. Apenas aguarde.
+
+6. Caso apareça na janela a opção para digitar, insira "Y" e dê "enter", após isso aguarde a finalização.
+
+5. Abra o Spotify normalmente
+Agora é só abrir o Spotify e aproveitar sua experiência Premium! 🎶
+
+6. Habilitar recursos no Spotify
+Após abrir, pode ir no "Marketplace" (ícone de carrinho), e instalar o "NoAds" para remover propagandas, e quaisquer outras funcionalidades que desejar.
